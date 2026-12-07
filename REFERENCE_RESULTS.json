@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e154-claude-research-phase1-2026-11-23",
+   "seal": "OMEGA-000000090",
+   "listing": "MANIFEST.json",
+   "files_verified": 23,
+   "verifier": "verify_e154_offline.py",
+   "tail": "16/16 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
+  }
+ ]
+}
